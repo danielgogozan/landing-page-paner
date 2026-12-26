@@ -5,7 +5,7 @@ include_in_header: false
 ---
 
 **Last updated**  
-Feb 05 2025
+Dec 27 2026
 
 # Privacy Policy
 Ilie-Daniel Gogozan built the Paner app as a Free app. This SERVICE is provided by Ilie-Daniel Gogozan at no cost and is intended for use as is.
@@ -20,14 +20,26 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 ## 1.0 Information We Collect
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to name, email. The information that I request will be retained on your device and is not collected by me in any way.
+You can use Paner as a guest, without your name or email. Your guest account has a random ID. If you sign in with Apple or Google, the app receives the name and email address that they share.
 
-The app does use third-party services that may collect information used to identify you.
+**What you add in the app** is saved online, on Google's Firebase servers. This lets you share lists with friends. If you sign in, you also keep your data when you change your phone. The app saves:
+
+- Your profile: name, profile picture and currency
+- Your lists: names, products, notes, dates, costs and receipt photos
+- Your templates and your friends
+- The issues that you report from Settings
+
+Friends that you add can see your name and profile picture. They see a list only if you share it with them.
+
+**How you use the app** is also collected, for example which features you open and when you create or finish a list. This helps me see what works and what to improve. It does not contain your name, your email, your photos, your costs or any text that you type. It is not linked to your Paner account.
+
+The app also uses third-party services that may collect information used to identify you, such as a device or app identifier.
 
 Third-party service providers used by the app:
 
 | Third Party | What is it used for? |
 | :--- | :--- |
+| [Firebase](https://firebase.google.com/support/privacy/) (Authentication, Firestore, Storage, Cloud Messaging) | Used to sign you in, to save and share your data, and to support notifications. |
 | [AdMob](https://support.google.com/admob/answer/6128543?hl=en) | Used to display ads |
 | [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)| Used to better understand the customer's experience within the app so that we can improve it. |
 | [Firebase Crashlytics](https://firebase.google.com/support/privacy/)| Used to detect crashes that users might encounter to fix them in future releases. |
@@ -85,17 +97,27 @@ We use **RevenueCat** to verify purchases and manage subscriptions. RevenueCatâ€
 
 <br>
 
-## 6.0 Links to Other Sites
+## 6.0 Your Choices and Deleting Your Data
+
+**Ads.** You can turn off personalized ads for your Google account in [My Ad Center](https://myadcenter.google.com/). Paner does not ask for permission to track you across the apps and websites of other companies.
+
+**Usage data.** The app does not have a switch for this yet. To stop it, delete the app from your device. This data is not linked to your account, so I cannot find or delete the usage data of one person. Google Analytics deletes the detailed data after 14 months at most.
+
+**Your account and data.** To delete your account, go to **Settings > Delete account** in the app. To ask me to delete any other data, or to get a copy of your data, write to me at gogozandaniel@gmail.com before you delete your account. Include your profile code, so that I can find your data. You find it in the app, under **Quick Actions > QR Code > Share code**. I will answer within one month.
+
+<br>
+
+## 7.0 Links to Other Sites
 This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
 
 <br>
 
-## 7.0 Changes to This Privacy Policy
+## 8.0 Changes to This Privacy Policy
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2023-01-09.
+This policy is effective as of Dec 27 2026.
 
 <br>
 
-## 8.0 Contact us
+## 9.0 Contact us
 If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at gogozandaniel@gmail.com or access [Paner website](https://danielgogozan.github.io/landing-page-paner/).
