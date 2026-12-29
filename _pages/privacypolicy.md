@@ -5,7 +5,7 @@ include_in_header: false
 ---
 
 **Last updated**  
-Dec 27 2026
+Dec 29 2026
 
 # Privacy Policy
 Ilie-Daniel Gogozan built the Paner app as a Free app. This SERVICE is provided by Ilie-Daniel Gogozan at no cost and is intended for use as is.
@@ -28,8 +28,11 @@ You can use Paner as a guest, without your name or email. Your guest account has
 - Your lists: names, products, notes, dates, costs and receipt photos
 - Your templates and your friends
 - The issues that you report from Settings
+- A notification address for each of your devices, so that you can get a notification when a friend shares a list. It stops working when you sign out, and it is deleted with your account
 
-Friends that you add can see your name and profile picture. They see a list only if you share it with them.
+Friends that you add can see your name and profile picture. They see a list only if you share it with them. A person who opens your invite link can see your name, your profile picture and the name of the list that you invite them to.
+
+When you share a list, the notification for your friend contains your name and the name of the list. It is sent through Firebase and Apple.
 
 **How you use the app** is also collected, for example which features you open and when you create or finish a list. This helps me see what works and what to improve. It does not contain your name, your email, your photos, your costs or any text that you type. It is not linked to your Paner account.
 
@@ -101,9 +104,9 @@ We use **RevenueCat** to verify purchases and manage subscriptions. RevenueCatâ€
 
 **Ads.** You can turn off personalized ads for your Google account in [My Ad Center](https://myadcenter.google.com/). Paner does not ask for permission to track you across the apps and websites of other companies.
 
-**Usage data.** The app does not have a switch for this yet. To stop it, delete the app from your device. This data is not linked to your account, so I cannot find or delete the usage data of one person. Google Analytics deletes the detailed data after 14 months at most.
+**Usage data.** If Paner asked for your choice about ads and usage data, you can change it at any time in **Settings > Privacy choices**. Paner asks where the law requires it, for example in the European Union, the United Kingdom and Switzerland. If you do not see this option, delete the app from your device to stop the collection. This data is not linked to your account, so I cannot find or delete the usage data of one person. Google Analytics deletes the detailed data after 14 months at most.
 
-**Your account and data.** To delete your account, go to **Settings > Delete account** in the app. To ask me to delete any other data, or to get a copy of your data, write to me at gogozandaniel@gmail.com before you delete your account. Include your profile code, so that I can find your data. You find it in the app, under **Quick Actions > QR Code > Share code**. I will answer within one month.
+**Your account and data.** To delete your account, go to **Settings > Delete account** in the app. To ask me to delete any other data, or to get a copy of your data, write to me at gogozandaniel@gmail.com before you delete your account. Include a screenshot of your QR code, so that I can find your data. To find it, open **At a glance** from the Home screen of the app and tap **My QR code**. In older versions, it is under **Quick Actions > QR Code**. I will answer within one month.
 
 <br>
 
@@ -115,7 +118,7 @@ This Service may contain links to other sites. If you click on a third-party lin
 ## 8.0 Changes to This Privacy Policy
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of Dec 27 2026.
+This policy is effective as of Dec 29 2026.
 
 <br>
 
